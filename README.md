@@ -1,55 +1,150 @@
-# Hi, I'm Victory Othuke Idama👋
+# Hi, I'm Victory Othuke Idama 👋
 
-Cybersecurity Analyst | SOC Operations | AWS Cloud Security | Security+ Certified
+### Cybersecurity Practitioner | Cloud Security | Detection Engineering | DevSecOps
 
-Passionate about threat detection, incident response, SIEM monitoring, and cloud security. Building hands-on experience through Microsoft Sentinel, AWS security projects, vulnerability assessments, and blue team labs.
+I have an IT support background and build practical cybersecurity experience through hands-on security projects, structured training, and continuous technical development.
 
-I am a cybersecurity professional with hands-on experience in:
+My current focus is **AWS cloud security, SOC and blue-team operations, threat detection, incident response, and security engineering**. I work on projects that explore how attackers exploit systems and how defenders can identify suspicious activity, strengthen infrastructure, and automate protective controls.
 
-- SIEM Monitoring & Log Analysis
-- Threat Detection & Incident Response
-- Vulnerability Assessment
-- Blue Team Operations
-- AWS IAM Security
-- AWS CloudTrail Monitoring
-- AWS S3 Security Hardening
-- AWS VPC & Network Segmentation
+## 🔐 Areas of Focus
 
-# Technical Skills
+- Security Operations Centre (SOC) and Blue Team Operations
+- SIEM Monitoring, Log Analysis, and Investigation
+- Threat Detection and Incident Response
+- AWS Cloud Security and IAM
+- CloudTrail Monitoring and Security Auditing
+- Security Automation and SOAR
+- Infrastructure as Code and Policy-as-Code
+- Container and Software Supply-Chain Security
+- Vulnerability Assessment and Network Security
+- Identity Security and Zero-Trust Concepts
 
+## 🛠️ Technical Skills & Tools
+
+**Cloud & Infrastructure**
+- AWS IAM, CloudTrail, S3, VPC, Security Groups, and Network ACLs
+- Terraform
+- LocalStack
+
+**Monitoring & Investigation**
 - Microsoft Sentinel
-- Splunk SIEM
+- Splunk
+- ELK Stack
 - Wireshark
+- Linux and Windows Event Analysis
+- EDR Investigation
+
+**Security Engineering & Automation**
+- Python
+- Bash and PowerShell
+- Open Policy Agent (OPA/Rego)
+- Conftest
+- pytest
+- EventBridge and SQS
+- GitHub Actions
+- Ed25519 digital signatures
+
+**Vulnerability & Application Security**
 - Nessus
+- Nmap
 - OWASP ZAP
-- Linux
-- Network Security
-- Endpoint Security
-- Log Analysis
-- Active Directory
-- Problem Solving
-- AWS IAM
-- AWS CloudTrail
-- AWS S3 Security
-- AWS VPC
-- Security Groups
-- Network Access Control Lists (NACLs)
+- Web Application Firewall (WAF)
 
-# Featured Projects
+## 🚀 Featured Projects
 
-- Microsoft Sentinel SIEM Lab
-- AWS IAM Security Lab
-- AWS CloudTrail Monitoring & Investigation Lab
-- AWS S3 Bucket Hardening Project
-- AWS VPC Network Segmentation Lab
-- OWASP ZAP Vulnerability Assessment
-- Wireshark Traffic Analysis
-- TryHackMe Blue Team Labs
+### 1. DevSecOps Container Guardrails
 
-# Certifications
+A DevSecOps project focused on container and software supply-chain security guardrails, policy enforcement, and automated security validation.
 
-- CompTIA Security+ SY0-701
-- GOMYCODE Intro to Cybersecurity
+**Focus:** DevSecOps, container security, policy-as-code, CI/CD, and security automation.
+
+[View Repository](https://github.com/idamacybersecurity/devsecops-container-guardrails)
+
+### 2. Zero-Trust Cloud Control-Plane Defense
+
+A cloud security project designed to detect selected suspicious AWS control-plane activities, investigate identity-related threats, and automate protective responses.
+
+**Implemented areas include:**
+- Terraform-based infrastructure provisioning.
+- OPA/Rego and Conftest policy enforcement.
+- CloudTrail, EventBridge, and SQS event-processing workflows.
+- Python-based detection of suspicious IAM activity and identity attribution.
+- IAM quarantine controls, including restrictive policies and access-key deactivation.
+- Quarantine rollback and supported configuration-drift remediation.
+- Ed25519-signed security baselines.
+- Automated tests and regression coverage.
+
+**Technologies:** Python, Terraform, AWS-compatible services, LocalStack, OPA, Conftest, EventBridge, SQS, pytest, and GitHub Actions.
+
+[View Project](https://github.com/idamacybersecurity/devsecops-container-guardrails/tree/main/cloud-control-plane-defense)
+
+*Validation has primarily been performed in a LocalStack-based environment. Some native AWS event-delivery and enforcement behaviours require further independent validation; project results should not be interpreted as proof of production deployment.*
+
+### 3. Python SAST Security Audit
+
+A Python-focused static application security testing and code-audit project.
+
+[View Repository](https://github.com/idamacybersecurity/python-sast-security-audit)
+
+### 4. AWS Security Labs
+
+Practical projects covering:
+- AWS IAM user management and MFA.
+- IAM privilege-escalation simulation.
+- CloudTrail monitoring and IAM permission investigation.
+- S3 bucket hardening.
+- VPC segmentation and EC2 deployment.
+- AWS Config compliance monitoring and S3 misconfiguration remediation.
+- AWS Lambda IAM user monitoring.
+
+### 5. SOC, SIEM & Blue Team Labs
+
+Hands-on monitoring, investigation, and defensive security projects covering:
+- Microsoft Sentinel SIEM.
+- Windows Event Monitoring with Splunk SIEM.
+- SSH brute-force detection with ELK Stack.
+- Wireshark traffic analysis.
+- EDR investigation.
+- Network attack detection and honeypot monitoring.
+- Phishing email analysis and incident-response workflows.
+- TryHackMe Blue Team labs.
+
+### 6. Vulnerability Assessment & Security Testing
+
+Projects covering:
+- Nessus and Nmap vulnerability assessment.
+- OWASP ZAP vulnerability assessment.
+- Vulnerability scanning and controlled exploit simulation.
+- PrestaShop Web Application Firewall lab.
+- Phishing awareness with Gophish.
+
+## 🎓 Certifications & Training
+
+- CompTIA Security+ (SY0-701)
+- GOMYCODE – Introduction to Cybersecurity
+- Bincom Academy – Certificate of Participation, Cyber Security Class (August 2026)
+
+## 📚 Continuous Learning
+
+I am continuing to develop practical skills in:
+- SOC monitoring and incident investigation.
+- Cloud threat detection and response.
+- AWS security architecture and identity protection.
+- Python security engineering and automation.
+- DevSecOps and software supply-chain security.
+- Container runtime security and zero-trust architecture.
+
+## 🤝 Connect With Me
+
+I welcome opportunities to learn, collaborate, share knowledge, and contribute to practical cybersecurity work.
+
+- **GitHub:** [@idamacybersecurity](https://github.com/idamacybersecurity)
+- **LinkedIn:** [Victory Othuke Idama](https://www.linkedin.com/in/idama-victory)
+- **Email:** idamavothuke@gmail.com
+
+---
+
+*This profile highlights practical projects and lab-based learning. Security testing is conducted in controlled environments for educational and defensive purposes.*
 
 
 # 🔥 Featured Projects
